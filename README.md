@@ -4,15 +4,27 @@
 
 An initiative by **SkyNova Drones Pvt. Ltd.**
 
-[Open the website](https://tea-garden-health.thespacedam.chatgpt.site) · [GitHub repository](https://github.com/notgivingadam/tea-garden-health-analyzer)
-
-> Access to the hosted website depends on its sharing settings.
+[GitHub repository](https://github.com/notgivingadam/tea-garden-health-analyzer)
 
 ## About the project
 
 Tea gardens can show uneven vegetation growth, moisture stress, and exposed soil across different areas and seasons. This application brings satellite-derived index maps and field observations into one interface to help users identify areas that need closer inspection.
 
 Users upload a tea-garden boundary and monthly satellite imagery, choose an analysis type, and inspect the resulting maps and pixel values. The application supports crop-health monitoring, moisture assessment, and visual interpretation of soil conditions.
+
+## Web interface
+
+### Landing page
+
+![ChaiNova landing page](docs/images/chai1.png)
+
+### Crop Health Analyzer
+
+![Crop Health Analyzer interface](docs/images/chai2.png)
+
+### Water Requirements Analyzer
+
+![Water Requirements Analyzer interface](docs/images/chai3.png)
 
 ## What the website does
 
