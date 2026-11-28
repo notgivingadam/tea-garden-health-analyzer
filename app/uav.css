@@ -1,0 +1,3 @@
+.drone-corner{width:150px;height:100px;background-image:url('/drone-icon.png')}
+.launch-drone{width:180px;height:120px;background-image:url('/drone-icon.png')}
+@media(max-width:700px){.drone-corner{width:105px;height:75px}.launch-drone{width:130px;height:90px}}

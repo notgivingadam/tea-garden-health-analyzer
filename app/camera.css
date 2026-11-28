@@ -1,0 +1,2 @@
+.camera-upload{grid-column:1/-1}.camera-upload .dropzone{min-height:105px}
+@media(max-width:760px){.camera-upload{grid-column:auto}}

@@ -1,0 +1,7 @@
+"use client";
+import {useState} from "react";
+import Analyzer from "../Analyzer";
+export default function AnalyzerPage(){const[tab,setTab]=useState<"crop"|"water"|"soil">("crop");return <main className={tab==="water"?"water-page":tab==="soil"?"soil-page":"crop-page"}>
+  <header className="topbar analyzer-header"><a className="brand" href="/"><span className="brandmark tea-leaves" aria-label="Tea leaves">🍃</span><span className="brand-name"><em>चायNova</em></span></a><nav className="product-tabs" aria-label="Analysis type"><button className={tab==="crop"?"active":""} onClick={()=>setTab("crop")}>Crop Health</button><button className={tab==="water"?"active":""} onClick={()=>setTab("water")}>Water Requirements</button><button className={tab==="soil"?"active":""} onClick={()=>setTab("soil")}>Soil Condition</button></nav><span className="headernote"><span>POWERED BY SKYNOVA DRONES PVT LTD</span><span className="flying-drone" aria-hidden="true"><svg viewBox="0 0 64 30"><path d="M18 14h28l-5 10H23zM27 10h10l4 4H23zM8 9h17M39 9h17M13 5v8M51 5v8"/><circle cx="13" cy="22" r="3"/><circle cx="51" cy="22" r="3"/></svg></span></span></header>
+  <div className={tab==="crop"?"tabpane active":"tabpane"}><Analyzer mode="crop"/></div><div className={tab==="water"?"tabpane active":"tabpane"}><Analyzer mode="water"/></div><div className={tab==="soil"?"tabpane active":"tabpane"}><Analyzer mode="soil"/></div>
+</main>}

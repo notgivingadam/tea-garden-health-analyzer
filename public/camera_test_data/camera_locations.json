@@ -1,0 +1,15 @@
+{
+  "1":{"name":"Binaguri Tea Region, West Bengal","lat":26.731,"lon":89.058,"status":"Diseased"},
+  "2":{"name":"Nagrakata Tea Region, West Bengal","lat":26.901,"lon":88.982,"status":"Diseased"},
+  "3":{"name":"Chalsa Tea Region, West Bengal","lat":26.879,"lon":88.792,"status":"Diseased"},
+  "4":{"name":"Malbazar Tea Region, West Bengal","lat":26.859,"lon":88.747,"status":"Healthy"},
+  "5":{"name":"Matelli Tea Region, West Bengal","lat":26.951,"lon":88.768,"status":"Healthy"},
+  "6":{"name":"Banarhat Tea Region, West Bengal","lat":26.793,"lon":89.031,"status":"Diseased"},
+  "7":{"name":"Makaibari Tea Region, West Bengal","lat":26.879,"lon":88.281,"status":"Diseased"},
+  "8":{"name":"Happy Valley Tea Region, West Bengal","lat":27.052,"lon":88.249,"status":"Diseased"},
+  "9":{"name":"Halmari Tea Region, Assam","lat":27.316,"lon":94.706,"status":"Diseased"},
+  "10":{"name":"Monabarie Tea Region, Assam","lat":26.792,"lon":92.829,"status":"Diseased"},
+  "11":{"name":"Mangalam Tea Region, Assam","lat":26.931,"lon":94.392,"status":"Diseased"},
+  "12":{"name":"Nahorhabi Tea Region, Assam","lat":27.054,"lon":94.608,"status":"Healthy"},
+  "13":{"name":"Harmutty Tea Region, Assam","lat":27.248,"lon":94.087,"status":"Healthy"}
+}

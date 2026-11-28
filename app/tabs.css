@@ -1,0 +1,13 @@
+:root{--ink:#f0f3ed;--muted:#111212;--line:#050605;--cream:#88aa0b;--green:#539b05}
+body{background:var(--cream);font-family:Inter,"Times New Roman",Arial,sans-serif}
+.crop-page{--green:#539b05;--cream:#88aa0b;min-height:100vh;background:#88aa0b}
+.water-page{--green:#087caf;--cream:#d8eff8;--ink:#082c3c;--muted:#173d4e;min-height:100vh;background:linear-gradient(180deg,#d9f1fb,#a9d9ed)}
+.brand-name{font-family:Georgia,"Times New Roman",serif;font-size:18px;font-weight:700;letter-spacing:.045em;color:#315f08}
+.brand-name em{font-style:italic}.water-page .brand-name{color:#075c86}
+.product-tabs{display:flex;gap:8px;align-items:center}.product-tabs button{border:1px solid #b7c8bf;background:#fff;color:#263c34;border-radius:999px;padding:9px 16px;font-weight:800;cursor:pointer}.product-tabs button.active{background:#315f08;border-color:#315f08;color:#fff}.water-page .product-tabs button.active{background:#087caf;border-color:#087caf}
+.tabpane{display:none}.tabpane.active{display:block}
+.analyzer-theme .panel,.analyzer-theme .panel h2,.analyzer-theme .panel h3,.analyzer-theme .panel strong,.analyzer-theme .panel label,.analyzer-theme .panel select,.analyzer-theme .panel option{color:#000}
+.analyzer-theme .panel p,.analyzer-theme .panel small,.analyzer-theme .panel .eyebrow{color:#111}
+.water-page .panelhead>span,.water-page .indexbadge{background:#d9eff8;color:#087caf}.water-page .modelnote{background:#e5f5fb}.water-page .dropzone.loaded{background:#e8f7fc;border-color:#58a7c8}.water-page .maptools button{background:#e6f2f7;color:#28566a}.water-page .maptools button.active,.water-page .primary{background:#087caf;color:#fff}.water-page .metrics i{background:#168dbd}.water-page .spinner{border-color:#c7e7f4;border-top-color:#087caf}
+.water-page .legend .low{background:#bde8f7}.water-page .legend .moderate{background:#43a9d1}.water-page .legend .healthy{background:#075a84}.water-page .status.water-level{background:#d9eff8;color:#075a84}
+@media(max-width:800px){.topbar{height:auto;min-height:72px;gap:10px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}.product-tabs{order:3;width:100%;justify-content:center}.product-tabs button{flex:1}}
